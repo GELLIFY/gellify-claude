@@ -1,0 +1,19 @@
+{
+  "name": "gellify-tools",
+  "owner": {
+    "name": "DevTools Team",
+    "email": "valerio.marzulli@gellify.com"
+  },
+  "plugins": [
+    {
+      "name": "engineering",
+      "source": "./code/engineering",
+      "description": "Skills for engineering team"
+    },
+    {
+      "name": "devops",
+      "source": "./code/devops",
+      "description": "Skills for devops team"
+    }
+  ]
+}
