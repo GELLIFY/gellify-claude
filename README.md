@@ -70,3 +70,4 @@ Every time a skill is updated, the admin must re-zip the skill folder and upload
 | deploy-checklist | Claude Code | - | - |
 | write-spec | Chat | - | - |
 | brand-voice | Chat | - | - |
+| gellify-to-cards | Chat | 0.2.0 | 2026-06-05 |
